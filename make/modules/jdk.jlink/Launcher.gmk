@@ -28,7 +28,7 @@
 # ===========================================================================
 
 # Workaround an apparent JIT issue; see https://github.com/eclipse-openj9/openj9/issues/24523.
-JIT_CONTROL := -Xjit:{jdk/internal/util/ArraysSupport.*}(log=arrayssupport.log,traceFull),verbose,vlog=vlog.txt -Xdump:jit+system:events=throw+systhrow,filter=java/io/IOException#jdk/internal/jmod/JmodFile.getInputStream
+JIT_CONTROL := -Xjit:{jdk/internal/util/ArraysSupport.*}(optLevel=noOpt,log=arrayssupport.log,traceFull),verbose,vlog=vlog.txt -Xdump:jit+system:events=throw+systhrow,filter=java/io/IOException#jdk/internal/jmod/JmodFile.getInputStream
 
 ################################################################################
 
